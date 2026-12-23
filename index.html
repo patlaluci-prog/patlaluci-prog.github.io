@@ -4,91 +4,354 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Josef Rames | Shadow Cards | Official Website</title>
-<meta name="description" content="Official website of Josef Rames, music artist behind Shadow Cards and independent software developer. Alternative rock, hard rock and software development.">
+
+<title>Josef Rames | Shadow Cards | Technology & Research</title>
+
+<meta name="description" content="Official website of Josef Rames, independent music artist behind Shadow Cards and developer of C3, C23, CHRONOS and C3 BrainReady technologies.">
+
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://patlaluci-prog.github.io/">
+<link rel="canonical" href="https://patlaluci-pro.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Josef Rames | Official Website">
+<meta property="og:description" content="Independent artist, software developer and technology researcher.">
+<meta property="og:image" content="https://patlaluci-pro.github.io/josef-rames.webp">
+<meta property="og:url" content="https://patlaluci-pro.github.io/">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://patlaluci-pro.github.io/#person",
   "name": "Josef Rames",
-  "alternateName": "Shadow Cards",
-  "url": "https://patlaluci-prog.github.io/",
-  "jobTitle": ["Music Artist", "Software Developer"],
+  "alternateName": "Josef Rameš",
+  "url": "https://patlaluci-pro.github.io/",
+  "image": "https://patlaluci-pro.github.io/josef-rames.webp",
+  "jobTitle": "Independent Artist and Software Developer",
+  "description": "Creator of the music project Shadow Cards and developer of experimental software technologies.",
+  "knowsAbout": [
+    "Software development",
+    "Adaptive systems",
+    "Experimental computing",
+    "Music composition",
+    "Alternative rock"
+  ],
   "sameAs": [
-    "https://musicbrainz.org/artist/758a965d-6175-4f1b-8102-b5d276e64e88"
+    "https://github.com/patlaluci-pro"
   ]
 }
 </script>
 
 <style>
+:root {
+  --background: #0d0e12;
+  --panel: #17181f;
+  --text: #f1f1f5;
+  --muted: #a8a8b5;
+  --accent: #ae91ed;
+  --border: #30303c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-  background: #0d0b14;
-  color: #eeeeee;
-  font-family: Arial, sans-serif;
-  max-width: 850px;
-  margin: auto;
-  padding: 40px 25px;
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.7;
 }
-h1 {
-  font-size: 48px;
-  margin-bottom: 0;
+.container {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 28px;
 }
-h2 { color: #b794f6; }
-a { color: #c4a5ff; }
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+nav a {
+  color: var(--muted);
+  margin-right: 20px;
+  text-decoration: none;
+}
+nav a:hover { color: white; }
+.brand {
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 60px;
+  padding: 85px 0;
+}
+.portrait {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+.eyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: clamp(44px, 7vw, 76px);
+  line-height: 1.1;
+  margin: 16px 0;
+  letter-spacing: -2px;
+}
+h2 {
+  font-size: 34px;
+  margin: 10px 0 20px;
+}
+h3 { margin: 10px 0; }
+p { color: var(--muted); }
+.subtitle {
+  font-size: 20px;
+  color: var(--text);
+}
 section {
-  border-top: 1px solid #393044;
-  padding: 25px 0;
+  padding: 60px 0;
+  border-top: 1px solid var(--border);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 26px;
+}
+.number {
+  color: var(--accent);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+.status {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 3px 10px;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--text);
+  text-decoration: none;
+}
+.button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 footer {
-  color: #999;
-  font-size: 14px;
+  border-top: 1px solid var(--border);
+  padding: 30px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 45px 0;
+  }
+  .grid { grid-template-columns: 1fr; }
+  .portrait { max-width: 300px; }
+  nav a { margin-right: 10px; }
 }
 </style>
 </head>
-<body>
 
-<header>
-<h1>Josef Rames</h1>
-<p>Music Artist &amp; Software Developer</p>
+<body>
+<div class="container">
+
+<nav>
+  <div class="brand">JOSEF RAMES</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#music">Music</a>
+    <a href="#technology">Technology</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero" id="about">
+  <div>
+    <div class="eyebrow">Independent creation & research</div>
+    <h1>Josef Rames</h1>
+    <div class="subtitle">
+      Independent Artist & Software Developer
+    </div>
+    <p>
+      Josef Rames is an independent creator working
+      across music, software development and
+      experimental computational systems.
+    </p>
+    <p>
+      His work brings together artistic expression,
+      adaptive technologies and unconventional
+      approaches to complex systems.
+    </p>
+    <div class="links">
+      <a class="button" href="#music">Explore Music</a>
+      <a class="button" href="#technology">Explore Technology</a>
+    </div>
+  </div>
+  <div>
+    <img class="portrait"
+         src="josef-rames.webp"
+         alt="AI-assisted portrait of Josef Rames"
+         width="1024" height="1024">
+  </div>
 </header>
 
-<section>
-<h2>About Josef Rames</h2>
-<p>Josef Rames is an independent music artist and software developer, also known for his music project Shadow Cards.</p>
+<section id="music">
+  <div class="eyebrow">01 / Music</div>
+  <h2>Shadow Cards</h2>
+  <p>
+    An independent music project exploring alternative
+    rock, hard rock and emotional storytelling.
+  </p>
+
+  <h3>Cards — EP</h3>
+  <p>Released May 24, 2026 · Four tracks · 15:06</p>
+
+  <div class="grid">
+    <article class="card">
+      <div class="number">TRACK 01 / 4:08</div>
+      <h3>Men's First Flowers</h3>
+    </article>
+
+    <article class="card">
+      <div class="number">TRACK 02 / 4:30</div>
+      <h3>Image in Hell</h3>
+    </article>
+
+    <article class="card">
+      <div class="number">TRACK 03 / 3:57</div>
+      <h3>Dealt Cards</h3>
+    </article>
+
+    <article class="card">
+      <div class="number">TRACK 04 / 2:31</div>
+      <h3>Last Smile</h3>
+    </article>
+  </div>
+
+  <div class="links">
+    <a class="button"
+       href="https://open.spotify.com/album/30bHvcSUhLIB66Q3sBK7e2"
+       target="_blank" rel="noopener">Spotify</a>
+
+    <a class="button"
+       href="https://music.apple.com/us/album/6784371851"
+       target="_blank" rel="noopener">Apple Music</a>
+
+    <a class="button"
+       href="https://musicbrainz.org/release/406d0e6a-034f-4c91-b1d3-ece89319cc46"
+       target="_blank" rel="noopener">MusicBrainz</a>
+  </div>
 </section>
 
-<section>
-<h2>Shadow Cards</h2>
-<p>Independent music project focused on alternative rock, hard rock and rock music.</p>
+<section id="technology">
+  <div class="eyebrow">02 / Technology & Research</div>
+  <h2>Independent Development</h2>
+  <p>
+    Research into adaptive computational architectures,
+    interconnected systems and experimental software engines.
+  </p>
 
-<h3>Cards (2026)</h3>
-<ol>
-<li>Men's First Flowers</li>
-<li>Image in Hell</li>
-<li>Dealt Cards</li>
-<li>Last Smile</li>
-</ol>
+  <div class="grid">
 
-<p>
-<a href="https://open.spotify.com/album/30bHvcSUhLIB66Q3sBK7e2">Spotify</a> |
-<a href="https://music.apple.com/us/album/6784371851">Apple Music</a> |
-<a href="https://musicbrainz.org/artist/758a965d-6175-4f1b-8102-b5d276e64e88">MusicBrainz</a>
-</p>
+    <article class="card">
+      <div class="number">TECHNOLOGY 01</div>
+      <h3>C3</h3>
+      <span class="status">Core technology</span>
+      <p>
+        An experimental adaptive computational engine
+        exploring interconnected components, dynamic
+        behaviour and collective adaptation within
+        a unified system.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="number">TECHNOLOGY 02</div>
+      <h3>C23</h3>
+      <span class="status">Application technology</span>
+      <p>
+        An integration-oriented software engine designed
+        to connect adaptive computational capabilities
+        with practical applications and digital services.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="number">TECHNOLOGY 03</div>
+      <h3>CHRONOS</h3>
+      <span class="status">In development</span>
+      <p>
+        An independent experimental research project
+        exploring computational behaviour, temporal
+        relationships and evolving system states.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="number">TECHNOLOGY 04</div>
+      <h3>C3 BrainReady</h3>
+      <span class="status">Research & development</span>
+      <p>
+        An evolving research architecture investigating
+        large-scale populations of interconnected adaptive
+        computational cells, collective behaviour and
+        organism-inspired computational systems.
+      </p>
+    </article>
+
+  </div>
+
+  <div class="links">
+    <a class="button"
+       href="https://github.com/patlaluci-pro"
+       target="_blank" rel="noopener">GitHub Profile</a>
+  </div>
 </section>
 
-<section>
-<h2>Software Development</h2>
-<p>Independent software development, experimental computational systems and application development.</p>
-<a href="https://github.com/patlaluci-prog">GitHub</a>
-</section>
+</main>
 
 <footer>
-Copyright © 2026 Josef Rames — Shadow Cards.
+  © 2026 Josef Rames · Shadow Cards · Independent Technology Research
+  <br>
+  Official personal website. All rights reserved.
 </footer>
 
+</div>
 </body>
 </html>
