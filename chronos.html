@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CHRONOS | Independent research into time and dynamics | Josef Rames</title><meta name="description" content="CHRONOS is an independent research engine for examining long-running historical sequences and time-dependent behaviour. It asks whether apparently random or variable observations contain meaningful changes, recurring tendencies or distinct periods, and whether those findings hold up against appropriate comparisons."><meta name="robots" content="index,follow"><link rel="canonical" href="https://patlaluci-prog.github.io/chronos.html"><meta property="og:type" content="website"><meta property="og:title" content="CHRONOS | Independent research into time and dynamics | Josef Rames"><meta property="og:description" content="CHRONOS is an independent research engine for examining long-running historical sequences and time-dependent behaviour. It asks whether apparently random or variable observations contain meaningful changes, recurring tendencies or distinct periods, and whether those findings hold up against appropriate comparisons."><meta property="og:url" content="https://patlaluci-prog.github.io/chronos.html"><style>
+:root {
+  --bg: #0f1013;
+  --panel: #18191f;
+  --text: #f1f1f5;
+  --muted: #a8a9b5;
+  --accent: #b69af5;
+  --border: #2c2d35;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 60px;
+  padding: 75px 0;
+}
+
+.eyebrow {
+  color: var(--accent);
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.1;
+  margin: 0 0 20px;
+  letter-spacing: -2px;
+}
+
+h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  margin: 0 0 24px;
+}
+
+h3 {
+  font-size: 21px;
+  margin: 12px 0;
+}
+
+.subtitle {
+  color: var(--text);
+  font-size: 19px;
+}
+
+p {
+  color: var(--muted);
+  margin: 12px 0;
+}
+
+.portrait {
+  width: 100%;
+  max-width: 380px;
+  justify-self: center;
+  margin: 0;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.portrait figcaption {
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+  margin-top: 8px;
+}
+
+section {
+  padding: 55px 0;
+  border-top: 1px solid var(--border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 28px 0;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 26px;
+}
+
+.card:hover {
+  border-color: #665581;
+}
+
+.number {
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.status {
+  display: inline-block;
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px 9px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 45px 0;
+  }
+
+  .portrait {
+    max-width: 300px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    gap: 14px;
+  }
+
+  section {
+    padding: 40px 0;
+  }
+}
+
+a {color:var(--accent)}
+a:focus-visible,button:focus-visible,summary:focus-visible {outline: 2px solid var(--accent); outline-offset:4px}
+.brand a {color:var(--text);text-decoration:none}
+nav {flex-wrap:wrap}
+html {scroll-padding-top:20px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.crumb {font-size:14px;margin-top:32px}
+.page-intro {padding:35px 0 45px}
+.page-intro h1 {font-size:clamp(36px,5.5vw,58px)}
+.lead {font-size:19px;max-width:760px}
+.tracklist {list-style:none;padding:0; margin:24px 0}
+.tracklist li {display:grid;grid-template-columns:2.5rem minmax(0,1fr) auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--border);align-items:center;scroll-margin-top:20px}
+.tracklist h3{margin:0;font-size:18px}
+.tracklist .time {color:var(--muted);font-variant-numeric:tabular-nums}
+.tracklist li:target,.project:target{outline:2px solid var(--accent);outline-offset:5px;border-radius:8px}
+.project {scroll-margin-top:20px}
+.project h2 {margin:0 0 10px}
+.project ul {color:var(--muted);padding-left:1.2rem}
+.primary {background:var(--accent);color:#181222;border-color:var(--accent);font-weight:bold}
+.primary:hover {background:#dbcaff;color:#181222}
+footer a {margin-right:15px}
+@media(max-width:480px){.tracklist li{gap:8px;grid-template-columns:1.7rem minmax(0,1fr) auto}.tracklist h3{font-size:16px}}
+
+.page-intro{padding-bottom:35px}
+.hero-summary{max-width:740px;font-size:19px}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.feature-grid article{border:1px solid var(--border);background:var(--panel);border-radius:12px;padding:22px}
+.feature-grid h3{margin-top:0}
+.feature-grid p{margin-bottom:0}
+.example{background:#15141b;border:1px solid #413853;border-left:4px solid var(--accent);border-radius:10px;padding:24px;margin:24px 0}
+.example h3{margin-top:0}
+.status{letter-spacing:.06em;font-size:11px}
+.detail-nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:35px}
+.detail-nav a[aria-current]{border-color:var(--accent);color:var(--accent)}
+.project-card a{display:inline-block;margin-top:14px}
+@media(max-width:700px){.feature-grid{grid-template-columns:1fr}.example{padding:17px}}
+</style></head><body><div class="container"><header><div class="brand"><a href="./">JOSEF RAMES</a></div><nav aria-label="Main navigation"><a href="./#about">About</a><a href="music.html">Music</a><a href="technology.html" aria-current="page">Technology</a></nav></header><main><p class="crumb"><a href="./">Home</a> / <a href="technology.html">Technology</a> / CHRONOS</p><div class="page-intro"><span class="status">Independent research and development</span><h1 style="margin-top:18px">CHRONOS</h1><h2>Understanding how systems change over time</h2><p class="hero-summary">CHRONOS is an independent research engine for examining long-running historical sequences and time-dependent behaviour. It asks whether apparently random or variable observations contain meaningful changes, recurring tendencies or distinct periods, and whether those findings hold up against appropriate comparisons.</p><div class="links"><a class="button primary" href="#capabilities">Capabilities</a><a class="button" href="#applications">Applications</a><a class="button" href="#availability">Development status</a></div></div><section><h2>The problem</h2><p>A whole-history average can hide changes that occur only during particular periods. Short-lived patterns can also look convincing when they are merely the result of chance. CHRONOS investigates temporal behaviour over extended histories without treating every apparent pattern as evidence.</p><h3>What makes it interesting</h3><p>CHRONOS examines changes and relationships across time rather than treating historical observations as interchangeable. A useful outcome can be a finding that no reliable structure has been established.</p></section><section id="capabilities"><h2>Research focus</h2><div class="feature-grid"><article><h3>Long historical records</h3><p>Investigate sequential observations over extended periods, including historical archives and time-stamped datasets.</p></article><article><h3>Changing regimes</h3><p>Study whether the behaviour of a system changes across periods rather than assuming it is constant.</p></article><article><h3>Recurring tendencies</h3><p>Explore whether comparable behaviour reappears at different times.</p></article><article><h3>Evidence-led analysis</h3><p>Distinguish potentially meaningful temporal structure from patterns that may occur by chance.</p></article></div></section><section id="applications"><h2>Potential applications</h2><ul><li>Time-series research and historical data analysis</li><li>Monitoring for changes in system behaviour</li><li>Exploration of trends, recurring patterns and evidence for future analytical models</li></ul><div class="example"><h3>Illustrative use: long-term system monitoring</h3><p>A sequence of observations from a monitored environment may appear broadly stable over a year while exhibiting changes during particular periods. Analysis could identify periods that deserve investigation and compare their behaviour. This is an illustrative use, not proof of predictive accuracy.</p></div></section><section id="availability"><h2>Development &amp; availability</h2><p>The research engine is in development. Potential analytical and forecasting applications require independent validation for each dataset; no guaranteed prediction or public demonstration is claimed.</p><div class="detail-nav"><a class="button" href="c3.html">C3</a><a class="button" href="c23.html">C23</a><a class="button" href="c4.html">C4</a><a class="button" href="chronos.html" aria-current="page">CHRONOS</a><a class="button" href="technology.html">All technologies</a></div></section></main><footer>&copy; 2026 Josef Rames · Shadow Cards · Technology &amp; Research <div class="links"><a href="./">Home</a><a href="music.html">Music</a><a href="technology.html">Technology</a><a href="https://github.com/patlaluci-prog">GitHub</a></div></footer></div></body></html>
