@@ -264,6 +264,29 @@ footer {
     padding: 40px 0;
   }
 }
+
+a {color:var(--accent)}
+a:focus-visible,button:focus-visible,summary:focus-visible {outline: 2px solid var(--accent); outline-offset:4px}
+.brand a {color:var(--text);text-decoration:none}
+nav {flex-wrap:wrap}
+html {scroll-padding-top:20px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.crumb {font-size:14px;margin-top:32px}
+.page-intro {padding:35px 0 45px}
+.page-intro h1 {font-size:clamp(36px,5.5vw,58px)}
+.lead {font-size:19px;max-width:760px}
+.tracklist {list-style:none;padding:0; margin:24px 0}
+.tracklist li {display:grid;grid-template-columns:2.5rem minmax(0,1fr) auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--border);align-items:center;scroll-margin-top:20px}
+.tracklist h3{margin:0;font-size:18px}
+.tracklist .time {color:var(--muted);font-variant-numeric:tabular-nums}
+.tracklist li:target,.project:target{outline:2px solid var(--accent);outline-offset:5px;border-radius:8px}
+.project {scroll-margin-top:20px}
+.project h2 {margin:0 0 10px}
+.project ul {color:var(--muted);padding-left:1.2rem}
+.primary {background:var(--accent);color:#181222;border-color:var(--accent);font-weight:bold}
+.primary:hover {background:#dbcaff;color:#181222}
+footer a {margin-right:15px}
+@media(max-width:480px){.tracklist li{gap:8px;grid-template-columns:1.7rem minmax(0,1fr) auto}.tracklist h3{font-size:16px}}
 </style>
 </head>
 
@@ -272,12 +295,12 @@ footer {
 <div class="container">
 
 <header>
-  <div class="brand">JOSEF RAMES</div>
+  <div class="brand"><a href="./">JOSEF RAMES</a></div>
 
   <nav>
     <a href="#about">About</a>
-    <a href="#music">Music</a>
-    <a href="#technology">Technology</a>
+    <a href="music.html">Music</a>
+    <a href="technology.html">Technology</a>
   </nav>
 </header>
 
@@ -309,8 +332,8 @@ footer {
     </p>
 
     <div class="links">
-      <a class="button" href="#music">Explore Music</a>
-      <a class="button" href="#technology">Explore Technology</a>
+      <a class="button" href="music.html">Explore Music</a>
+      <a class="button" href="technology.html">Explore Technology</a>
     </div>
   </div>
 
@@ -328,7 +351,7 @@ footer {
 
 <section id="music">
 
-  <div class="eyebrow">01 / Music</div>
+  
 
   <h2>Shadow Cards</h2>
 
@@ -345,48 +368,50 @@ footer {
 
     <article class="card">
       <div class="number">Track 01 / 4:08</div>
-      <h3>Men's First Flowers</h3>
+      <h3><a href="music.html#mens-first-flowers">Men's First Flowers</a></h3>
     </article>
 
     <article class="card">
       <div class="number">Track 02 / 4:30</div>
-      <h3>Image in Hell</h3>
+      <h3><a href="music.html#image-in-hell">Image in Hell</a></h3>
     </article>
 
     <article class="card">
       <div class="number">Track 03 / 3:57</div>
-      <h3>Dealt Cards</h3>
+      <h3><a href="music.html#dealt-cards">Dealt Cards</a></h3>
     </article>
 
     <article class="card">
       <div class="number">Track 04 / 2:31</div>
-      <h3>Last Smile</h3>
+      <h3><a href="music.html#last-smile">Last Smile</a></h3>
     </article>
 
   </div>
 
   <div class="links">
     <a class="button"
-       href="https://open.spotify.com/search/Shadow%20Cards">
+       href="https://open.spotify.com/album/30bHvcSUhLIB66Q3sBK7e2">
        Spotify
     </a>
 
     <a class="button"
-       href="https://music.apple.com/gb/search?term=Shadow%20Cards">
+       href="https://music.apple.com/us/album/6784371851">
        Apple Music
     </a>
 
     <a class="button"
-       href="https://musicbrainz.org/search?query=Shadow+Cards&type=artist&method=indexed">
+       href="https://musicbrainz.org/artist/758a965d-6175-4f1b-8102-b5d276e64e88">
        MusicBrainz
     </a>
+    <a class="button" href="https://music.amazon.co.uk/albums/B0H6NKKRXV">Amazon Music</a>
+    <a class="button primary" href="music.html">Explore discography</a>
   </div>
 
 </section>
 
 <section id="technology">
 
-  <div class="eyebrow">02 / Technology</div>
+  
 
   <h2>Technology &amp; Research</h2>
 
@@ -398,52 +423,48 @@ footer {
   <div class="grid">
 
     <article class="card">
-      <div class="number">Technology 01</div>
+      
 
-      <h3>C3</h3>
+      <h3><a href="technology.html#c3">C3</a></h3>
 
       <span class="status">Core Technology</span>
 
       <p>
-        An experimental adaptive computational engine
-        exploring interconnected components, dynamic
-        behaviour and collective adaptation within
-        a unified system.
+        Lightweight adaptive state middleware designed for
+        applications, edge devices, sensors and machines.
       </p>
     </article>
 
     <article class="card">
-      <div class="number">Technology 02</div>
+      
 
-      <h3>C23</h3>
+      <h3><a href="technology.html#c23">C23</a></h3>
 
       <span class="status">Application Technology</span>
 
       <p>
-        An integration-oriented software engine designed
-        to connect adaptive computational capabilities
-        with practical applications and digital services.
+        An on-device visual intelligence engine for scanning,
+        scoring, comparison and proposing candidate variants.
       </p>
     </article>
 
     <article class="card">
-      <div class="number">Technology 03</div>
+      
 
-      <h3>CHRONOS</h3>
+      <h3><a href="technology.html#chronos">CHRONOS</a></h3>
 
       <span class="status">In Development</span>
 
       <p>
-        An independent experimental research project
-        exploring computational behaviour, temporal
-        relationships and evolving system states.
+        A mathematical research engine investigating statistical
+        temporal structures in sequential historical data.
       </p>
     </article>
 
     <article class="card">
-      <div class="number">Technology 04</div>
+      
 
-      <h3>C3 BrainReady</h3>
+      <h3><a href="technology.html#c3-brainready">C3 BrainReady</a></h3>
 
       <span class="status">Research &amp; Development</span>
 
@@ -458,6 +479,7 @@ footer {
   </div>
 
   <div class="links">
+    <a class="button primary" href="technology.html">Explore research</a>
     <a class="button"
        href="https://github.com/patlaluci-prog">
        GitHub Profile
@@ -470,7 +492,7 @@ footer {
 
 <footer>
   &copy; 2026 Josef Rames · Shadow Cards · Technology &amp; Research
-</footer>
+<div class="links"><a href="music.html">Music</a><a href="technology.html">Technology</a><a href="https://github.com/patlaluci-prog">GitHub</a></div></footer>
 
 </div>
 
