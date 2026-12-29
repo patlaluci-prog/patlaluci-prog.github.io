@@ -23,12 +23,15 @@
   "@type": "Person",
   "@id": "https://patlaluci-prog.github.io/#josef-rames",
   "name": "Josef Rames",
+  "alternateName": ["Josef Rameš", "Shadow Cards"],
   "url": "https://patlaluci-prog.github.io/",
   "image": "https://patlaluci-prog.github.io/josef-rames.webp",
   "jobTitle": "Independent Artist and Software Developer",
   "description": "Independent creator behind Shadow Cards and experimental computational technologies C3, C23, C4 and CHRONOS.",
   "sameAs": [
-    "https://github.com/patlaluci-prog"
+    "https://github.com/patlaluci-prog",
+    "https://musicbrainz.org/artist/758a965d-6175-4f1b-8102-b5d276e64e88",
+    "https://open.spotify.com/artist/51bkbu663aLGNRVbe6eTGW"
   ],
   "knowsAbout": [
     "Alternative Rock",
@@ -287,6 +290,7 @@ html {scroll-padding-top:20px}
 .primary:hover {background:#dbcaff;color:#181222}
 footer a {margin-right:15px}
 @media(max-width:480px){.tracklist li{gap:8px;grid-template-columns:1.7rem minmax(0,1fr) auto}.tracklist h3{font-size:16px}}
+.about-layout{display:grid;grid-template-columns:1fr 1.5fr;gap:48px}.about-layout p:first-child{margin-top:0}.card .button{margin-top:12px}.hero .links{margin-top:30px}.hero p{max-width:690px}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}@media(max-width:700px){.about-layout{grid-template-columns:1fr;gap:8px}}
 </style>
 </head>
 
@@ -306,7 +310,7 @@ footer a {margin-right:15px}
 
 <main>
 
-<div class="hero" id="about">
+<div class="hero">
 
   <div>
     <div class="eyebrow">
@@ -319,20 +323,10 @@ footer a {margin-right:15px}
       Independent Artist &amp; Software Developer
     </p>
 
-    <p>
-      Josef Rames is an independent creator working across
-      music, software development and experimental
-      computational systems.
-    </p>
-
-    <p>
-      His work brings together artistic expression,
-      adaptive technologies and unconventional
-      approaches to complex systems.
-    </p>
+    <p>I write music as Shadow Cards and develop original computational technologies. This is the home of both sides of my independent work.</p>
 
     <div class="links">
-      <a class="button" href="music.html">Explore Music</a>
+      <a class="button primary" href="music.html">Discover Shadow Cards</a>
       <a class="button" href="technology.html">Explore Technology</a>
     </div>
   </div>
@@ -349,6 +343,12 @@ footer a {margin-right:15px}
 
 </div>
 
+<section id="about">
+  <div class="about-layout">
+    <div><h2>About Josef</h2><p class="subtitle">Music, curiosity and independent development.</p></div>
+    <div><p>I'm Josef Rames (Josef Rameš), the artist behind Shadow Cards and an independent software developer. I write my own music and lyrics, perform the vocals, and develop experimental software systems.</p><p>My technical work is driven by a question: how can computational systems respond more usefully to change? My projects span adaptive computing, application integration and research into behaviour over time.</p><p>Whether making a song or exploring a new technology, I value original ideas, practical experimentation and the freedom to follow an idea until it becomes something tangible.</p></div>
+  </div>
+</section>
 <section id="music">
 
   
@@ -356,11 +356,11 @@ footer a {margin-right:15px}
   <h2>Shadow Cards</h2>
 
   <p>
-    An independent music project exploring alternative rock,
-    hard rock and emotional storytelling.
+    My independent solo music project moves between intimate, darker sounds and the energy of alternative and hard rock. The songs explore isolation, resistance and the freedom of finding your own way.
   </p>
 
   <h3>Cards — EP</h3>
+  <p>Four songs. At its heart, a three-part story of moving from emotional emptiness through resistance to a sense of freedom.</p>
 
   <p>Released May 24, 2026 · Four tracks · 15:06</p>
 
@@ -389,9 +389,9 @@ footer a {margin-right:15px}
   </div>
 
   <div class="links">
-    <a class="button"
+    <a class="button primary"
        href="https://open.spotify.com/album/30bHvcSUhLIB66Q3sBK7e2">
-       Spotify
+       Listen on Spotify
     </a>
 
     <a class="button"
@@ -404,7 +404,7 @@ footer a {margin-right:15px}
        MusicBrainz
     </a>
     <a class="button" href="https://music.amazon.co.uk/albums/B0H6NKKRXV">Amazon Music</a>
-    <a class="button primary" href="music.html">Explore discography</a>
+    <a class="button" href="music.html">The story &amp; discography</a>
   </div>
 
 </section>
@@ -417,24 +417,28 @@ footer a {margin-right:15px}
       <h3><a href="c3.html">C3</a></h3>
       <span class="status">Core technology</span>
       <p>Adaptive computing designed to support applications and systems operating in changing conditions.</p>
+      <a class="button" href="c3.html">Explore C3</a>
     </article>
 
     <article class="card">
       <h3><a href="c23.html">C23</a></h3>
       <span class="status">Application technology</span>
       <p>Application-oriented technology connecting computational capabilities with practical software and visual-intelligence solutions.</p>
+      <a class="button" href="c23.html">Explore C23</a>
     </article>
 
     <article class="card">
       <h3><a href="c4.html">C4</a></h3>
       <span class="status">Private research &amp; development</span>
       <p>A next generation of adaptive computational systems, currently in private research and development.</p>
+      <a class="button" href="c4.html">Explore C4</a>
     </article>
 
     <article class="card">
       <h3><a href="chronos.html">CHRONOS</a></h3>
       <span class="status">Research &amp; development</span>
       <p>Independent investigation of temporal relationships and the dynamics of evolving systems.</p>
+      <a class="button" href="chronos.html">Explore CHRONOS</a>
     </article>
   </div>
   <div class="links">
