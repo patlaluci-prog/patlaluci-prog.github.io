@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://patlaluci-prog.github.io/sitemap.xml
